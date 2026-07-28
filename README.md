@@ -49,11 +49,4 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tuananh511&theme=default" alt="GitHub Streak" height="165"/>
-</p>
-
----
-
 <p align="center"><i>Xây bot, gỡ lỗi, lặp lại. 🔁</i></p> 
