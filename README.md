@@ -1,54 +1,60 @@
+
 <h1 align="center">Xin chào, mình là Hanakomon 👋</h1>
+
 <p align="center">
-  Freelancer với nền tảng Systems Thinking & IT — mê xây automation, bot, và pipeline tích hợp AI.
+  <strong>Automation · AI Integration · Desktop Utilities</strong><br />
+  Freelancer với nền tảng IT, quan tâm đến Systems Thinking và xây dựng các công cụ giải quyết vấn đề thực tế.
+</p>
+
+<p align="center">
+  <a href="https://github.com/tuananh511">GitHub</a> · Việt Nam
 </p>
 
 ---
 
 ### 🧭 Về mình
-- <img src="https://flagcdn.com/16x12/vn.png" alt="VN" width="16"/> Đang ở Việt Nam
-- 🛠️ Xây dựng các tool tự động hóa, bot, và pipeline AI như dự án cá nhân / portfolio
-- ⚙️ Ưu tiên hạ tầng **zero-cost**: GitHub Actions, cron-job.org free tier, các free API tier
-- 🎮 Rảnh thì cày Genshin Impact và games
+
+Mình thích biến những công việc lặp lại hoặc quy trình rời rạc thành các công cụ nhỏ gọn, dễ sử dụng và dễ duy trì.
+
+- Xây dựng bot, automation workflow và pipeline tích hợp API.
+- Phát triển tiện ích Windows và ứng dụng desktop phục vụ nhu cầu thực tế.
+- Ứng dụng AI/LLM vào những phần cần xử lý ngôn ngữ, ngữ cảnh hoặc đánh giá nội dung.
+- Ưu tiên kiến trúc vừa đủ, xử lý lỗi rõ ràng và chi phí vận hành thấp — không thêm hạ tầng nếu chưa thực sự cần.
 
 ---
 
-### 🚀 Đang hoạt động
-| Dự án | Mô tả |
-|---|---|
-| **discordXgenshin-giftcode-notifier** | Bot tự động kiểm tra gift code Genshin Impact mỗi giờ qua Hoyocodes API, dedupe, gửi Discord embed qua webhook — chạy 100% free trên GitHub Actions + cron-job.org |
-| **telegram-reality-bot** | Bot Telegram gửi quote phản chiếu (reality) bằng tiếng Việt do Gemini sinh ra, có chấm điểm chất lượng & dedupe semantic |
-| **export-import-microsoft-todo** | Script backup/khôi phục dữ liệu Microsoft To Do qua Microsoft Graph API, đăng nhập bằng device-code flow, không lưu secret cục bộ |
-| **windows-todo-popup** | Script PowerShell nhẹ, nhắc việc buổi sáng còn dang dở bằng pop-up Windows, tự chạy qua Task Scheduler |
-| **ezviz-float-cam** | App Windows hiển thị stream RTSP từ camera Ezviz trong cửa sổ nổi kính mờ, luôn nằm trên cùng |
-| **twwh3-solo-mp-vn** | Patch cho Total War: Warhammer III để chơi campaign multiplayer một mình (solo) |
+### 🚀 Dự án tiêu biểu
+
+| Dự án | Mô tả | Công nghệ |
+|---|---|---|
+| [**ezviz-float-cam**](https://github.com/tuananh511/ezviz-float-cam) | Ứng dụng Windows hiển thị camera EZVIZ qua RTSP trong cửa sổ nổi luôn nằm trên cùng. Hỗ trợ ghi hình thủ công, tự động ghi khi phát hiện chuyển động, quản lý dung lượng và khôi phục phiên ghi bị gián đoạn. | Python · PySide6 · VLC · RTSP |
+| [**GlideScroll**](https://github.com/tuananh511/GlideScroll) | Tiện ích Windows tạo hiệu ứng cuộn chuột có quán tính kiểu macOS, dùng Win32 API và cơ chế loại trừ theo từng ứng dụng để không can thiệp vào game. | C# · .NET 8 · Win32 API |
+| [**windows-todo-popup**](https://github.com/tuananh511/windows-todo-popup) | Popup nhắc các công việc Microsoft To Do đến hạn hoặc quá hạn; cho phép đánh dấu hoàn thành và nhắc lại sau. Tự chạy theo lịch Windows, không cần tiến trình chạy nền thường trực. | PowerShell · Microsoft Graph · Task Scheduler |
+| [**telegram-reality-bot**](https://github.com/tuananh511/telegram-reality-bot) | Bot Telegram gửi nội dung chiêm nghiệm bằng tiếng Việt do Gemini tạo, có chống gửi trùng, nhận biết sự kiện trong ngày và giới hạn khung giờ gửi. Vận hành qua GitHub Actions và cron-job.org, không cần VPS. | Python · Gemini API · Telegram Bot API · GitHub Actions |
+| [**export-import-microsoft-todo**](https://github.com/tuananh511/export-import-microsoft-todo) | Công cụ sao lưu và khôi phục danh sách, công việc, ghi chú, hạn và nhắc nhở của Microsoft To Do qua Microsoft Graph API. Đăng nhập bằng device-code flow, không lưu secret hoặc token trên máy. | Python · Microsoft Graph API · MSAL |
 
 ---
 
-### 📦 Đã lưu trữ (archived)
-| Dự án | Mô tả |
-|---|---|
-| **genshin-ai-agent** | Tool phân tích tài khoản Genshin Impact qua Enka Network (UID, Spiral Abyss, Imaginarium Theater) — đang refactor thành 3 hàm độc lập với GUI desktop bằng PySide6, xuất báo cáo HTML |
-| **discord-ai-companion (Airi)** | AI đồng hành giọng nói cho Discord voice channel — tạm dừng do lỗi tương thích giữa py-cord và DAVE encryption mới của Discord |
-| **dien-telegram-bot** | Bot tra cứu lịch cắt điện EVNNPC qua Telegram — tạm dừng do bị chặn IP datacenter |
-| **airdrop-intelligence** | AI research assistant crawl, chấm điểm và báo airdrop crypto mới qua Telegram, chạy free trên GitHub Actions |
-| **didauhp** | PWA tổng hợp thời tiết, giao thông và lịch cúp điện cho người dân Hải Phòng |
-| **GlideScroll** | Cuộn chuột mượt kiểu Mac trên Windows, tự loại trừ theo từng app để không ảnh hưởng game |
-| **EFI-ASUS-PRIME-H310M-E-R2.0** | OpenCore EFI để chạy macOS High Sierra trên mainboard ASUS PRIME H310M-E R2.0 |
+### 🧪 Một số thử nghiệm khác
+
+- [**airdrop-intelligence**](https://github.com/tuananh511/airdrop-intelligence) — Pipeline thu thập dữ liệu từ nhiều nguồn, chuẩn hóa, loại trùng, chấm điểm bằng rule-based và AI tùy chọn, sau đó gửi thông báo qua Telegram. Dự án hiện tạm dừng.
+- [**didauhp**](https://github.com/tuananh511/didauhp) — PWA hướng tới người dân Hải Phòng, tổng hợp thông tin thời tiết và chuẩn bị cấu trúc mở rộng cho dữ liệu giao thông, cúp điện. Dự án hiện đã lưu trữ.
+
+[Khám phá tất cả repositories →](https://github.com/tuananh511?tab=repositories)
 
 ---
 
 ### 🧰 Công cụ & công nghệ
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23_/_.NET-512BD4?style=flat&logo=csharp&logoColor=white)
-![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![Telegram](https://img.shields.io/badge/-Telegram_Bot_API-26A5E4?style=flat&logo=telegram&logoColor=white)
-![Discord](https://img.shields.io/badge/-Discord_Webhook-5865F2?style=flat&logo=discord&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
-![Colab](https://img.shields.io/badge/-Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat&logo=qt&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft%20Graph-5E5E5E?style=flat&logo=microsoft&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat&logo=telegram&logoColor=white)
 
 ---
 
-<p align="center"><i>Xây bot, gỡ lỗi, lặp lại. 🔁</i></p>
+<p align="center"><i>Build practical tools. Keep systems simple.</i></p>
