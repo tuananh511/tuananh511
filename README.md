@@ -53,13 +53,6 @@ Mình thích biến những công việc lặp lại hoặc quy trình rời r�
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=tuananh511&theme=github-dark&hide_border=true&area=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=tuananh511&theme=github-compact&hide_border=true&area=true" alt="Biểu đồ đóng góp trong một tháng gần nhất" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=tuananh511&locale=vi&theme=github-dark-blue" />
     <img src="https://streak-stats.demolab.com/?user=tuananh511&locale=vi" alt="Tổng số đóng góp và chuỗi ngày đóng góp" />
   </picture>
